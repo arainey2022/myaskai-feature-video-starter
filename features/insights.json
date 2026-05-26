@@ -1,0 +1,72 @@
+{
+  "featureName": "Insights",
+  "featureLogoSrc": "/public/logo/myaskai-bubble.png",
+  "headline": "Turn conversations into *insights*",
+  "tagline": "Know what your customers really want.",
+  "beats": [
+    {
+      "layout": "chat-only",
+      "chat": [
+        { "role": "user", "text": "What's been driving tickets this week?" },
+        { "role": "ai", "text": "I'd have to read all 2,341 conversations to know." }
+      ],
+      "typewriter": true,
+      "aiResponseDelay": 8,
+      "durationFrames": 192,
+      "chatFontSize": 36,
+      "overlayScale": 1.2,
+      "caption": "The answers are buried in your conversations — and nobody's reading."
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "insights-themes",
+      "chat": [
+        { "role": "ai", "text": "Top topics, ranked by volume." }
+      ],
+      "typewriter": true,
+      "transitionVerb": "Reading every conversation…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 480,
+      "mockupSlideStart": 70,
+      "screenScale": 1.05,
+      "chatFontSize": 42
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "insights-trends",
+      "chat": [
+        { "role": "ai", "text": "Catch what's growing. Spot what's slipping." }
+      ],
+      "typewriter": true,
+      "transitionVerb": "Spotting *trends*…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 380,
+      "mockupSlideStart": 60,
+      "screenScale": 1.05,
+      "chatFontSize": 42
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "insights-digest",
+      "chat": [
+        { "role": "ai", "text": "Your weekly insights — on autopilot." }
+      ],
+      "typewriter": true,
+      "transitionVerb": "Summarizing the week…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 440,
+      "mockupSlideStart": 56,
+      "screenScale": 1.1,
+      "chatFontSize": 42
+    }
+  ],
+  "interlude": {
+    "afterBeat": 0,
+    "text": "Every conversation has *signal*",
+    "bg": "vermilion"
+  },
+  "subBrand": "From conversations to action"
+}

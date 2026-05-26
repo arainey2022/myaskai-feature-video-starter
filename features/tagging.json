@@ -1,0 +1,65 @@
+{
+  "featureName": "Tagging",
+  "featureLogoSrc": "/public/logo/myaskai-bubble.png",
+  "headline": "My AskAI now *tags* every ticket",
+  "tagline": "Automatically categorize every conversation.",
+  "beats": [
+    {
+      "layout": "chat-only",
+      "chat": [
+        { "role": "user", "text": "Which categories are spiking this week?" },
+        { "role": "ai", "text": "I can't tell — most tickets aren't tagged." }
+      ],
+      "typewriter": true,
+      "aiResponseDelay": 8,
+      "durationFrames": 168,
+      "chatFontSize": 36,
+      "overlayScale": 1.25,
+      "caption": "Tagging is the chore no one finishes — and the data no one trusts."
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "auto-tagging",
+      "chat": [
+        { "role": "ai", "text": "Every conversation tagged the moment it lands." }
+      ],
+      "typewriter": true,
+      "transitionVerb": "Tagging automatically…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 440,
+      "mockupSlideStart": 70,
+      "screenScale": 1.05,
+      "chatFontSize": 40
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "tag-routing",
+      "chat": [{ "role": "ai", "text": "Route by tag. Block by tag." }],
+      "typewriter": true,
+      "durationFrames": 340,
+      "mockupSlideStart": 50,
+      "screenScale": 1.1,
+      "chatFontSize": 42
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "tag-trends",
+      "chat": [{ "role": "ai", "text": "Reliable tags. Reliable reports." }],
+      "typewriter": true,
+      "transitionVerb": "Spotting trends…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 360,
+      "mockupSlideStart": 56,
+      "screenScale": 1.1,
+      "chatFontSize": 42
+    }
+  ],
+  "interlude": {
+    "afterBeat": 1,
+    "text": "Now you stay in *control*",
+    "bg": "vermilion"
+  },
+  "subBrand": "Reliable tags. Reliable reports."
+}

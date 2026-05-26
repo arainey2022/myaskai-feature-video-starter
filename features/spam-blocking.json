@@ -1,0 +1,39 @@
+{
+  "featureName": "Spam Blocking",
+  "featureLogoSrc": "/public/logo/myaskai-bubble.png",
+  "headline": "Stop your AI replying to *spam*",
+  "tagline": "Silent on the noise. Sharp on the real ones.",
+
+  "beats": [
+    {
+      "layout": "chat-only",
+      "chat": [
+        { "role": "user", "text": "50% off everything today only — click here to grab the deal before it ends!" },
+        { "role": "ai",   "text": "Thanks for sharing! Could you tell me which products are included in the 50% off?" }
+      ],
+      "typewriter": true,
+      "aiResponseDelay": 8,
+      "durationFrames": 180,
+      "chatFontSize": 36,
+      "caption": "Most AI agents reply to every email — newsletters and all."
+    },
+    {
+      "layout": "chat-plus-mockup",
+      "mockup": "spam-block-list",
+      "chat": [
+        { "role": "ai", "text": "Block by address, domain, or subject." }
+      ],
+      "typewriter": true,
+      "aiResponseDelay": 8,
+      "transitionVerb": "Telling the AI what to *ignore*…",
+      "transitionVerbDuration": 60,
+      "transitionVerbPulse": true,
+      "durationFrames": 460,
+      "mockupSlideStart": 70,
+      "screenScale": 1.05,
+      "chatFontSize": 42
+    }
+  ],
+
+  "subBrand": "for customer-facing inboxes"
+}
