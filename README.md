@@ -14,6 +14,8 @@ The full step-by-step guide — install the Claude desktop app, open Code mode, 
 
 About 10 minutes from zero to a previewable video in your browser.
 
+> **One thing to know up front:** this kit runs on your own computer (Mac or Windows) — that's what lets you watch the preview update live in your browser. If you're using Claude in the cloud, switch to running on your computer first.
+
 ## What's powering this
 
 The video framework underneath is **<a href="https://www.remotion.dev/" target="_blank" rel="noopener">Remotion</a>** — an open-source library that lets you build videos with React components. It's what makes "ask Claude to add a new scene" actually work, because every scene is just code Claude can read and edit.
